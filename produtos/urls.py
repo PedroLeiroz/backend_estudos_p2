@@ -1,7 +1,7 @@
-from django.urls import path
-from .views import listar_produtos
+from rest_framework.routers import SimpleRouter
+from .views import ProdutoViewSet
 
+router = SimpleRouter()
+router.register('produtos', ProdutoViewSet)
 
-urlpatterns = [
-    path('produtos/', listar_produtos),
-]
+urlpatterns = router.urls

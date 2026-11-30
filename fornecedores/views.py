@@ -1,7 +1,7 @@
-from django.http import JsonResponse
-
+from rest_framework import viewsets
 from .models import Fornecedor
+from .serializers import FornecedorSerializer
 
-def listar_fornecedores(request):
-    fornecedores = Fornecedor.objects.all().values('id','nome', 'email', 'data_cadastro')
-    return JsonResponse(list(fornecedores), safe=False)
+class FornecedorViewSet(viewsets.ModelViewSet):
+    queryset = Fornecedor.objects.all()
+    serializer_class = FornecedorSerializer

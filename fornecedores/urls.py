@@ -1,8 +1,7 @@
-from django.urls import path
+from rest_framework.routers import SimpleRouter
+from .views import FornecedorViewSet
 
-from .views import listar_fornecedores
+router = SimpleRouter()
+router.register('fornecedores', FornecedorViewSet)
 
-
-urlpatterns =[
-    path('fornecedores/', listar_fornecedores),
-]
+urlpatterns = router.urls

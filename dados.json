@@ -1,0 +1,31 @@
+[
+{
+  "model": "clientes.cliente",
+  "pk": 1,
+  "fields": {
+    "nome": "qqq",
+    "email": "abc@gnmail.coim",
+    "senha": "qqq",
+    "data_cadastro": "2026-11-30T15:39:49.428Z",
+    "pagamento": "PENDENTE"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1500000$h6J1Bihvg8C3Q9xDvqJs8k$drvHGk24UQr5oFoNLsX08m29hqb1VrMd1UlkZJ3+Pk8=",
+    "last_login": "2026-11-30T15:39:37.728Z",
+    "is_superuser": true,
+    "username": "pedro",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-11-30T15:39:21.158Z",
+    "groups": [],
+    "user_permissions": []
+  }
+}
+]
